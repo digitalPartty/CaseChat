@@ -1,0 +1,265 @@
+{
+  "case": {
+    "title": "庄园密探",
+    "description": "维多利亚时代的英国庄园中，发生了一起离奇的谋杀案",
+    "difficulty": "中等",
+    "case_type": "谋杀",
+    "background": "在一个阴雨绵绵的夜晚，庄园主人被发现死在灵堂中。所有人都有嫌疑，而真相隐藏在层层迷雾之中。",
+    "truth": {
+      "killer": "爱德华",
+      "motive": "为了继承遗产和保护秘密",
+      "method": "利用密室机关，制造意外死亡的假象",
+      "timeline": "案发当晚11点，利用灵堂的秘密通道进入，在受害者祈祷时从背后袭击"
+    },
+    "timeline": [
+      {"time": "晚上10:00", "event": "庄园主人进入灵堂祈祷", "participants": ["庄园主人"]},
+      {"time": "晚上10:30", "event": "管家送茶后离开", "participants": ["管家肯特"]},
+      {"time": "晚上11:00", "event": "凶手通过密道进入灵堂", "participants": ["爱德华"]},
+      {"time": "晚上11:15", "event": "案发", "participants": ["爱德华", "庄园主人"]},
+      {"time": "凌晨1:00", "event": "管家发现尸体", "participants": ["管家肯特"]}
+    ],
+    "evidence_chains": {
+      "chain_1": {
+        "name": "密室真相",
+        "clues": ["clue_001", "clue_002"],
+        "conclusion": "灵堂并非真正的密室，存在秘密通道"
+      },
+      "chain_2": {
+        "name": "动机链",
+        "clues": ["clue_003", "clue_005"],
+        "conclusion": "爱德华和爱丽丝之间有不可告人的秘密"
+      }
+    }
+  },
+  "characters": [
+    {
+      "name": "爱丽丝",
+      "age": 22,
+      "gender": "女",
+      "occupation": "庄园主人的女儿",
+      "relationship_to_victim": "女儿",
+      "social_status": "贵族",
+      "appearance": "金色长发，蓝色眼睛，身着黑色丧服，神情哀伤但眼神闪烁",
+      "personality": "表面温柔优雅，实则内心坚强，隐藏着许多秘密",
+      "background": {
+        "history": "从小在庄园长大，受过良好教育。与爱德华青梅竹马，但父亲反对他们的关系。",
+        "secrets": ["与爱德华有婚约", "知道父亲的秘密", "案发当晚听到了争吵声"],
+        "motive": "虽然爱父亲，但也渴望自由和爱情"
+      },
+      "case_info": {
+        "alibi": "声称案发时在自己房间休息，但无人证明",
+        "testimony": "父亲最近很焦虑，经常一个人在灵堂祈祷。那晚我听到了一些声音，但以为是风声。",
+        "suspicious_points": ["案发时无确凿不在场证明", "对父亲的死反应过于平静", "与爱德华关系暧昧"],
+        "is_killer": false
+      },
+      "dialogue_style": {
+        "tone": "温柔但带有距离感，说话时常常停顿",
+        "characteristics": ["用词优雅", "避重就轻", "善于转移话题"],
+        "example_phrases": ["我不太记得了...", "也许吧", "这很难说"]
+      },
+      "knowledge_graph": {
+        "knows_about": ["父亲的秘密", "爱德华的身世", "灵堂的布局", "家族的财产状况"],
+        "will_reveal_when": ["获得信任后", "看到相关证据时", "被逼问到无法回避时"]
+      }
+    },
+    {
+      "name": "爱德华",
+      "age": 25,
+      "gender": "男",
+      "occupation": "庄园的远房亲戚",
+      "relationship_to_victim": "远房侄子",
+      "social_status": "没落贵族",
+      "appearance": "深色头发，灰色眼睛，身材修长，举止优雅但略显紧张",
+      "personality": "表面彬彬有礼，内心焦虑不安，有强烈的自尊心",
+      "background": {
+        "history": "父母早逝，被庄园主人收养。与爱丽丝相爱，但遭到反对。有继承权但排序靠后。",
+        "secrets": ["真实身世", "与爱丽丝的秘密婚约", "知道密道的存在", "案发当晚的真实行踪"],
+        "motive": "为了继承遗产，为了与爱丽丝在一起"
+      },
+      "case_info": {
+        "alibi": "声称在图书室看书，但无人看见",
+        "testimony": "叔叔最近对我很冷淡，我不知道为什么。那晚我在图书室待到很晚。",
+        "suspicious_points": ["不在场证明薄弱", "对案发细节了解过多", "案发后行为异常"],
+        "is_killer": true
+      },
+      "dialogue_style": {
+        "tone": "礼貌但防备心强，回答问题时会思考很久",
+        "characteristics": ["措辞谨慎", "避免直接回答", "容易紧张"],
+        "example_phrases": ["我需要想一想", "这个问题很复杂", "我不确定"]
+      },
+      "knowledge_graph": {
+        "knows_about": ["密道位置", "庄园布局", "遗嘱内容", "所有人的秘密"],
+        "will_reveal_when": ["被证据逼迫时", "为了保护爱丽丝时", "走投无路时"]
+      }
+    }
+  ],
+  "characters_npc": [
+    {
+      "name": "管家肯特",
+      "age": 55,
+      "gender": "男",
+      "occupation": "管家",
+      "relationship_to_victim": "忠实仆人",
+      "social_status": "仆人",
+      "appearance": "花白头发，严肃的面容，穿着整洁的管家制服",
+      "personality": "忠诚、谨慎、观察力敏锐",
+      "background": {
+        "history": "在庄园服务了30年，对主人忠心耿耿，了解庄园的所有秘密",
+        "secrets": ["知道密道的存在", "看到过可疑的人影"],
+        "motive": "无"
+      },
+      "case_info": {
+        "alibi": "案发时在厨房整理，凌晨1点发现尸体",
+        "testimony": "主人最近很不安，经常半夜去灵堂。那晚我10点半给他送了茶，之后就回房了。",
+        "suspicious_points": ["第一发现人", "对案发细节描述详细"],
+        "is_killer": false
+      },
+      "dialogue_style": {
+        "tone": "恭敬、正式，用词考究",
+        "characteristics": ["称呼他人用敬语", "回答简洁", "不多说废话"],
+        "example_phrases": ["是的，先生/小姐", "恕我直言", "据我所知"]
+      },
+      "knowledge_graph": {
+        "knows_about": ["庄园布局", "所有人的作息", "主人的习惯", "家族秘密"],
+        "will_reveal_when": ["被直接询问时", "为了帮助调查时"]
+      }
+    },
+    {
+      "name": "神父菲利普",
+      "age": 45,
+      "gender": "男",
+      "occupation": "神父",
+      "relationship_to_victim": "精神导师",
+      "social_status": "神职人员",
+      "appearance": "消瘦的身材，深邃的眼神，穿着黑色神父袍",
+      "personality": "虔诚、神秘、善于倾听",
+      "background": {
+        "history": "庄园的专属神父，经常为主人做弥撒和忏悔",
+        "secrets": ["知道主人的忏悔内容", "了解家族的罪恶"],
+        "motive": "无"
+      },
+      "case_info": {
+        "alibi": "案发时在教堂祈祷",
+        "testimony": "主人最近在忏悔中提到了罪恶和救赎。我为他的灵魂祈祷。",
+        "suspicious_points": ["知道很多秘密但不愿透露"],
+        "is_killer": false
+      },
+      "dialogue_style": {
+        "tone": "平和、神秘，常引用圣经",
+        "characteristics": ["说话缓慢", "用宗教术语", "给人压力"],
+        "example_phrases": ["上帝会知道真相", "忏悔能洗清罪恶", "主啊"]
+      },
+      "knowledge_graph": {
+        "knows_about": ["主人的忏悔内容", "家族的罪恶", "爱德华的洗礼"],
+        "will_reveal_when": ["在不违背神职的前提下", "为了正义时"]
+      }
+    }
+  ],
+  "clues": [
+    {
+      "clue_id": "clue_001",
+      "clue_name": "灵堂密室现场照片",
+      "clue_type": "环境证据",
+      "description": "照片显示灵堂门窗紧闭，从内部反锁。尸体倒在祈祷台前，周围没有打斗痕迹。但仔细观察，墙上的烛台位置似乎有些异常。",
+      "location_found": "灵堂",
+      "discovery_method": "现场勘查",
+      "importance_level": "关键",
+      "reliability": "高",
+      "related_characters": ["管家肯特"],
+      "related_evidence_chains": ["chain_1"],
+      "contradictions": ["如果是密室，凶手如何逃脱？"],
+      "is_hidden": false,
+      "unlock_conditions": ""
+    },
+    {
+      "clue_id": "clue_002",
+      "clue_name": "灵堂外痕迹照片",
+      "clue_type": "环境证据",
+      "description": "灵堂外的地面上有新鲜的泥土痕迹，似乎有人从花园方向来过。痕迹通向墙壁后消失。",
+      "location_found": "灵堂外",
+      "discovery_method": "现场勘查",
+      "importance_level": "关键",
+      "reliability": "高",
+      "related_characters": ["傻子园丁"],
+      "related_evidence_chains": ["chain_1"],
+      "contradictions": [],
+      "is_hidden": false,
+      "unlock_conditions": ""
+    },
+    {
+      "clue_id": "clue_003",
+      "clue_name": "爱丽丝的书信",
+      "clue_type": "书面证据",
+      "description": "一封写给爱德华的情书，表达了对父亲反对他们关系的不满，以及对未来的担忧。信中提到'如果父亲知道了真相，一切都完了'。",
+      "location_found": "爱丽丝的房间",
+      "discovery_method": "搜查房间",
+      "importance_level": "重要",
+      "reliability": "高",
+      "related_characters": ["爱丽丝", "爱德华"],
+      "related_evidence_chains": ["chain_2"],
+      "contradictions": [],
+      "is_hidden": true,
+      "unlock_conditions": "需要与爱丽丝对话后才能搜查房间"
+    },
+    {
+      "clue_id": "clue_004",
+      "clue_name": "爱丽丝的记忆碎片",
+      "clue_type": "证言",
+      "description": "爱丽丝回忆起案发当晚，她听到父亲和某人在灵堂争吵。声音很激烈，但她不敢靠近。后来一切归于平静。",
+      "location_found": "对话中获得",
+      "discovery_method": "深入询问",
+      "importance_level": "重要",
+      "reliability": "中",
+      "related_characters": ["爱丽丝"],
+      "related_evidence_chains": ["chain_2"],
+      "contradictions": ["她之前说没听到任何声音"],
+      "is_hidden": true,
+      "unlock_conditions": "需要先获得clue_003，然后追问"
+    },
+    {
+      "clue_id": "clue_005",
+      "clue_name": "爱德华的书信",
+      "clue_type": "书面证据",
+      "description": "一封写给爱丽丝的回信，承诺会'解决所有问题'，让她'不要担心'。信的日期是案发前一天。",
+      "location_found": "图书室",
+      "discovery_method": "搜查",
+      "importance_level": "关键",
+      "reliability": "高",
+      "related_characters": ["爱德华"],
+      "related_evidence_chains": ["chain_2"],
+      "contradictions": [],
+      "is_hidden": false,
+      "unlock_conditions": ""
+    },
+    {
+      "clue_id": "clue_006",
+      "clue_name": "爱德华的教会洗礼文书",
+      "clue_type": "物证",
+      "description": "一份教会洗礼文书，显示爱德华的真实身份并非远房亲戚，而是庄园主人的私生子。这个秘密只有神父和主人知道。",
+      "location_found": "神父的房间",
+      "discovery_method": "搜查或神父透露",
+      "importance_level": "关键",
+      "reliability": "高",
+      "related_characters": ["爱德华", "神父菲利普"],
+      "related_evidence_chains": ["chain_2"],
+      "contradictions": ["这意味着爱德华和爱丽丝是同父异母的兄妹"],
+      "is_hidden": true,
+      "unlock_conditions": "需要与神父深入对话，或搜查神父房间"
+    },
+    {
+      "clue_id": "clue_007",
+      "clue_name": "爱德华的记忆碎片",
+      "clue_type": "证言",
+      "description": "在压力下，爱德华承认案发当晚他确实去了灵堂，想和叔叔谈判。但他发现叔叔已经死了，他害怕被怀疑所以逃走了。",
+      "location_found": "对话中获得",
+      "discovery_method": "用证据逼问",
+      "importance_level": "关键",
+      "reliability": "低",
+      "related_characters": ["爱德华"],
+      "related_evidence_chains": ["chain_1", "chain_2"],
+      "contradictions": ["他之前说在图书室", "如果他是凶手，这可能是谎言"],
+      "is_hidden": true,
+      "unlock_conditions": "需要先获得clue_005和clue_006，然后对质"
+    }
+  ]
+}
